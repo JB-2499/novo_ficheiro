@@ -1,6 +1,6 @@
 # Novo ficheiro
 
->Versão atual do projeto: 0.1
+>Versão atual do projeto: 1.0.0
 
 >Versão Java utilizada: Microsoft OpenJDK 21
 
