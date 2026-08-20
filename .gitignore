@@ -17,6 +17,11 @@ bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
 
+### Environment Files ###
+.env
+.env.local
+.env.*.local
+
 ### IntelliJ IDEA ###
 .idea
 *.iws
